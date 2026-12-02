@@ -2,15 +2,29 @@ package main
 
 import (
 	"nprimo/aoc-2026/day01"
+	"nprimo/aoc-2026/day02"
 	"os"
 )
 
 func main() {
-	raw, err := os.ReadFile("./day01/input.txt")
-	if err != nil {
-		panic(err)
+	if len(os.Args) != 2 {
+		panic("run with one arg")
 	}
 
-	println(day01.Part1(string(raw)))
-	println(day01.Part2(string(raw)))
+	switch os.Args[1] {
+	case "day1":
+		raw, err := os.ReadFile("./day01/input.txt")
+		if err != nil {
+			panic(err)
+		}
+		println(day01.Part1(string(raw)))
+		println(day01.Part2(string(raw)))
+	case "day2":
+		raw, err := os.ReadFile("./day02/input.txt")
+		if err != nil {
+			panic(err)
+		}
+		println(day02.Part1(string(raw)))
+
+	}
 }
