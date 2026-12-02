@@ -25,6 +25,7 @@ func main() {
 			panic(err)
 		}
 		println(day02.Part1(string(raw)))
+		println(day02.Part2(string(raw)))
 
 	}
 }
