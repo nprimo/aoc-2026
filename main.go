@@ -3,6 +3,7 @@ package main
 import (
 	"nprimo/aoc-2026/day01"
 	"nprimo/aoc-2026/day02"
+	"nprimo/aoc-2026/day03"
 	"os"
 )
 
@@ -26,6 +27,11 @@ func main() {
 		}
 		println(day02.Part1(string(raw)))
 		println(day02.Part2(string(raw)))
-
+	case "day3":
+		raw, err := os.ReadFile("./day03/input.txt")
+		if err != nil {
+			panic(err)
+		}
+		println(day03.Part1(string(raw)))
 	}
 }
